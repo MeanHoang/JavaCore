@@ -1,8 +1,5 @@
-package corejava.vol1.fundamentals;
+package vol1.fundamentals;
 
-/**
- * Chapter 3 — First program following Core Java book.
- */
 public class HelloWorld
 {
     public static void main(String[] args)
